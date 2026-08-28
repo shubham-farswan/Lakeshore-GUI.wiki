@@ -4,11 +4,11 @@ This wiki documents how to install, run, release, troubleshoot, and automate the
 
 ## Pages
 
-- [User Guide](User-Guide.md) - how to run the app, connect the controller, change settings, and log data.
-- [Automation and Remote Control](Automation-and-Remote-Control.md) - how to run setpoint sequences and control the GUI from Python, MATLAB, LabVIEW, or another program.
-- [Troubleshooting](Troubleshooting.md) - common errors and what they usually mean.
-- [Release Checklist](Release-Checklist.md) - what to upload to GitHub and how to publish version 1.
-- [Developer Notes](Developer-Notes.md) - project structure, important files, and build notes.
+- [User Guide](https://github.com/shubham-farswan/Lakeshore-GUI/wiki/User-Guide) - how to run the app, connect the controller, change settings, and log data.
+- [Automation and Remote Control](https://github.com/shubham-farswan/Lakeshore-GUI/wiki/Automation-and-Remote-Control) - how to run setpoint sequences and control the GUI from Python, MATLAB, LabVIEW, or another program.
+- [Troubleshooting](https://github.com/shubham-farswan/Lakeshore-GUI/wiki/Troubleshooting) - common errors and what they usually mean.
+- [Release Checklist](https://github.com/shubham-farswan/Lakeshore-GUI/wiki/Release-Checklist) - what to upload to GitHub and how to publish version 1.
+- [Developer Notes](https://github.com/shubham-farswan/Lakeshore-GUI/wiki/Developer-Notes) - project structure, important files, and build notes.
 
 ## What The App Does
 
