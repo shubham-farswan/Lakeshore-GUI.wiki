@@ -1,47 +1,5 @@
 # Troubleshooting
 
-## Git: fatal: not a git repository
-
-Error:
-
-```text
-fatal: not a git repository (or any of the parent directories): .git
-```
-
-Meaning:
-
-Git cannot find a valid repository. In this project, this happened because the `.git` folder existed but was empty.
-
-Fix:
-
-```powershell
-git init
-git status
-git add .gitignore README.md lakeshore_gui.py lakeshore_gui.spec lakeshore wiki
-git commit -m "Release version 1.0.0"
-```
-
-## Git Remote URL Mistake
-
-Wrong:
-
-```powershell
-git remote add origin [https://github.com/shubham-farswan/Lakeshore-GUI](https://github.com/shubham-farswan/Lakeshore-GUI)
-```
-
-Correct:
-
-```powershell
-git remote add origin https://github.com/shubham-farswan/Lakeshore-GUI.git
-```
-
-If the wrong remote already exists:
-
-```powershell
-git remote remove origin
-git remote add origin https://github.com/shubham-farswan/Lakeshore-GUI.git
-```
-
 ## No COM Ports Shown
 
 Possible causes:
