@@ -22,7 +22,7 @@ For a released Windows package, users should only need to unzip the release pack
 Open PowerShell in the project folder:
 
 ```powershell
-D:\Development\Temperature Controller
+Directory\Temperature Controller
 ```
 
 Run:
